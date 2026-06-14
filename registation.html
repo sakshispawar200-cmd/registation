@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 5px #2575fc;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1a5ed8;
+}
+    </style>
+</head>
+<body>
+<form action="">
+        <label for="">full name</label>
+        <input type="text" name=" fullname"requied>
+        <br><br>
+        <label for="">email</label>
+        <input type="email"name="email"requird>
+        <br><br>
+        <label for="">password</label>
+        <input type="password">
+        <br><br>
+        <label for="">re-entered password</label>
+        <input type="password">
+        <br><br>
+        <label for="">gender</label>
+        <input type="radio"value="M"name="gender"
+        <label for="">male</label>
+        <input type="radio" value="F" name="Gender">
+        <label for="">female</label>
+        <br><br>
+
+        <label for="">DOBbel>
+        <input type="date">
+        <br>
+        <select>
+            <option value="">JAVA</option>
+            <option value="">C++</option>
+            <option value="">Python</option>
+            <option value="">Ruby</option>
+
+
+        </select>
+
+
+        <br><br>
+
+
+        <!-- file -->
+        <input type="file">
+
+        <input type="submit"
+        
+</form>
+
+</body>
+</html>
